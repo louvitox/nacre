@@ -1,0 +1,380 @@
+[
+  {
+    "list": "easylist",
+    "lines": 87221,
+    "network": 62199,
+    "cosmetic": 24602,
+    "scriptlets": 0,
+    "rules": 4099,
+    "unsupported": {
+      "selector": 52,
+      "host-regex": 2,
+      "domain-regex": 1,
+      "regex-re2": 14
+    },
+    "regex": 5,
+    "lots": 0
+  },
+  {
+    "list": "ubo-ads",
+    "lines": 23503,
+    "network": 6029,
+    "cosmetic": 7020,
+    "scriptlets": 9253,
+    "rules": 4025,
+    "unsupported": {
+      "option:replace": 16,
+      "selector": 21,
+      "scriptlet:json-edit": 16,
+      "scriptlet:jsonl-edit-xhr-response": 1,
+      "html-filter": 132,
+      "scriptlet:trusted-create-html": 13,
+      "scriptlet:trusted-suppress-native-method": 20,
+      "scriptlet:trusted-replace-outbound-text": 14,
+      "option:uritransform": 10,
+      "option:urlskip": 26,
+      "scriptlet:trusted-override-element-method": 8,
+      "scriptlet:trusted-json-edit-fetch-response": 21,
+      "scriptlet:prevent-innerHTML": 7,
+      "regex-lookaround": 37,
+      "option:header": 42,
+      "scriptlet:edit-object-on-setter": 6,
+      "host-regex": 36,
+      "scriptlet-generic": 23,
+      "scriptlet:trusted-json-edit": 21,
+      "scriptlet:trusted-json-edit-xhr-response": 10,
+      "option:top": 3,
+      "scriptlet:prevent-clipboard-write": 2,
+      "scriptlet:xml-prune": 19,
+      "scriptlet:m3u-prune": 7,
+      "domain-regex": 1,
+      "scriptlet:spoof-css": 5,
+      "too-broad": 1,
+      "option:cname": 2,
+      "scriptlet:alert-buster": 1,
+      "scriptlet:prevent-canvas": 2,
+      "option:ipaddress": 3,
+      "option:1$2/": 1,
+      "scriptlet:prevent-navigation": 1,
+      "scriptlet:multiup": 1,
+      "option:requestheader": 1,
+      "snippet": 1,
+      "scriptlet:mpegdash-prune": 1,
+      "scriptlet:zee-media-video": 1,
+      "redirect-rule": 302,
+      "regex-re2": 51,
+      "redirect:noop-1s.mp4": 1,
+      "removeparam-regex": 8
+    },
+    "regex": 144,
+    "lots": 42
+  },
+  {
+    "list": "ubo-quick",
+    "lines": 472,
+    "network": 92,
+    "cosmetic": 110,
+    "scriptlets": 173,
+    "rules": 82,
+    "unsupported": {
+      "scriptlet:json-edit": 2,
+      "scriptlet:jsonl-edit-xhr-response": 3,
+      "option:replace": 17,
+      "host-regex": 1,
+      "html-filter": 13,
+      "option:header": 3,
+      "regex-lookaround": 5,
+      "scriptlet:trusted-create-html": 7,
+      "scriptlet:trusted-override-element-method": 2,
+      "scriptlet:trusted-replace-outbound-text": 2,
+      "scriptlet:trusted-suppress-native-method": 2,
+      "option:uritransform": 4,
+      "selector": 4,
+      "option:ipaddress": 1,
+      "redirect-rule": 4,
+      "regex-re2": 1
+    },
+    "regex": 9,
+    "lots": 1
+  },
+  {
+    "list": "ubo-unbreak",
+    "lines": 2558,
+    "network": 1674,
+    "cosmetic": 154,
+    "scriptlets": 302,
+    "rules": 1429,
+    "unsupported": {
+      "host-regex": 2,
+      "option:cname": 28,
+      "html-filter": 17,
+      "option:replace": 1,
+      "scriptlet:fingerprint2": 1,
+      "scriptlet:trusted-replace-outbound-text": 1,
+      "redirect-rule": 19,
+      "removeparam-regex": 3
+    },
+    "regex": 0,
+    "lots": 1
+  },
+  {
+    "list": "peter-lowe",
+    "lines": 3572,
+    "network": 3492,
+    "cosmetic": 0,
+    "scriptlets": 0,
+    "rules": 16,
+    "unsupported": {},
+    "regex": 0,
+    "lots": 0
+  },
+  {
+    "list": "liste-fr",
+    "lines": 14651,
+    "network": 11069,
+    "cosmetic": 3571,
+    "scriptlets": 0,
+    "rules": 3660,
+    "unsupported": {
+      "option:webrtc": 1,
+      "selector": 4,
+      "regex-re2": 2
+    },
+    "regex": 0,
+    "lots": 0
+  },
+  {
+    "list": "easylist-de",
+    "lines": 6042,
+    "network": 2281,
+    "cosmetic": 3694,
+    "scriptlets": 0,
+    "rules": 1834,
+    "unsupported": {
+      "selector": 18,
+      "option:genericblock": 2,
+      "regex-re2": 1
+    },
+    "regex": 3,
+    "lots": 0
+  },
+  {
+    "list": "easylist-es",
+    "lines": 2658,
+    "network": 697,
+    "cosmetic": 1947,
+    "scriptlets": 0,
+    "rules": 585,
+    "unsupported": {
+      "regex-re2": 2
+    },
+    "regex": 6,
+    "lots": 0
+  },
+  {
+    "list": "easylist-it",
+    "lines": 4215,
+    "network": 1156,
+    "cosmetic": 3049,
+    "scriptlets": 0,
+    "rules": 1056,
+    "unsupported": {
+      "regex-re2": 1
+    },
+    "regex": 2,
+    "lots": 0
+  },
+  {
+    "list": "easyprivacy",
+    "lines": 57285,
+    "network": 57207,
+    "cosmetic": 6,
+    "scriptlets": 44,
+    "rules": 9681,
+    "unsupported": {
+      "too-broad": 1,
+      "scriptlet:json-edit": 1,
+      "scriptlet:prevent-innerHTML": 1,
+      "regex-re2": 1
+    },
+    "regex": 6,
+    "lots": 1
+  },
+  {
+    "list": "ubo-privacy",
+    "lines": 1851,
+    "network": 1231,
+    "cosmetic": 16,
+    "scriptlets": 339,
+    "rules": 960,
+    "unsupported": {
+      "option:urlskip": 217,
+      "regex-lookaround": 2,
+      "html-filter": 6,
+      "option:header": 4,
+      "too-broad": 5,
+      "option:uritransform": 9,
+      "scriptlet:json-edit-fetch-request": 2,
+      "scriptlet:proxy-apply-config": 1,
+      "option:replace": 1,
+      "scriptlet-generic": 1,
+      "regex-re2": 7,
+      "removeparam-regex": 4
+    },
+    "regex": 13,
+    "lots": 5
+  },
+  {
+    "list": "url-params",
+    "lines": 2775,
+    "network": 2676,
+    "cosmetic": 1,
+    "scriptlets": 0,
+    "rules": 938,
+    "unsupported": {
+      "option:app": 1,
+      "removeparam-regex": 97
+    },
+    "regex": 0,
+    "lots": 0
+  },
+  {
+    "list": "ubo-badware",
+    "lines": 4799,
+    "network": 4585,
+    "cosmetic": 115,
+    "scriptlets": 23,
+    "rules": 1508,
+    "unsupported": {
+      "regex-lookaround": 6,
+      "option:ipaddress": 37,
+      "host-regex": 3,
+      "option:header": 2,
+      "regex-re2": 28
+    },
+    "regex": 126,
+    "lots": 1
+  },
+  {
+    "list": "urlhaus",
+    "lines": 2574,
+    "network": 2574,
+    "cosmetic": 0,
+    "scriptlets": 0,
+    "rules": 32,
+    "unsupported": {},
+    "regex": 0,
+    "lots": 0
+  },
+  {
+    "list": "phishing",
+    "lines": 38315,
+    "network": 38314,
+    "cosmetic": 0,
+    "scriptlets": 0,
+    "rules": 24091,
+    "unsupported": {},
+    "regex": 0,
+    "lots": 0
+  },
+  {
+    "list": "cookies",
+    "lines": 28311,
+    "network": 2114,
+    "cosmetic": 23445,
+    "scriptlets": 2468,
+    "rules": 1787,
+    "unsupported": {
+      "scriptlet:prevent-dialog": 1,
+      "selector": 2
+    },
+    "regex": 1,
+    "lots": 7
+  },
+  {
+    "list": "ubo-cookies",
+    "lines": 2391,
+    "network": 61,
+    "cosmetic": 145,
+    "scriptlets": 2125,
+    "rules": 59,
+    "unsupported": {
+      "compat": 5,
+      "host-regex": 37,
+      "scriptlet-generic": 3
+    },
+    "regex": 0,
+    "lots": 15
+  },
+  {
+    "list": "newsletters",
+    "lines": 6129,
+    "network": 193,
+    "cosmetic": 5828,
+    "scriptlets": 104,
+    "rules": 168,
+    "unsupported": {},
+    "regex": 0,
+    "lots": 1
+  },
+  {
+    "list": "web-push",
+    "lines": 1701,
+    "network": 495,
+    "cosmetic": 1132,
+    "scriptlets": 64,
+    "rules": 291,
+    "unsupported": {
+      "selector": 1
+    },
+    "regex": 0,
+    "lots": 1
+  },
+  {
+    "list": "annoyances",
+    "lines": 4070,
+    "network": 764,
+    "cosmetic": 3188,
+    "scriptlets": 102,
+    "rules": 441,
+    "unsupported": {},
+    "regex": 0,
+    "lots": 1
+  },
+  {
+    "list": "ubo-annoyances",
+    "lines": 3441,
+    "network": 264,
+    "cosmetic": 1054,
+    "scriptlets": 2017,
+    "rules": 190,
+    "unsupported": {
+      "html-filter": 29,
+      "option:urlskip": 3,
+      "scriptlet:trusted-suppress-native-method": 5,
+      "host-regex": 2,
+      "scriptlet:alert-buster": 1,
+      "scriptlet:json-edit": 1,
+      "selector": 7,
+      "option:uritransform": 4,
+      "option:replace": 3,
+      "scriptlet:trusted-replace-outbound-text": 1,
+      "option:1embed.wcostream.com\\/inc\\/video-js$2/": 1,
+      "scriptlet:trusted-create-html": 1,
+      "redirect-rule": 22
+    },
+    "regex": 1,
+    "lots": 4
+  },
+  {
+    "list": "social",
+    "lines": 13981,
+    "network": 666,
+    "cosmetic": 13188,
+    "scriptlets": 1,
+    "rules": 595,
+    "unsupported": {},
+    "regex": 0,
+    "lots": 1
+  }
+]

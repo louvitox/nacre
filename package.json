@@ -1,0 +1,27 @@
+{
+  "name": "nacre",
+  "version": "1.3.2",
+  "private": true,
+  "type": "module",
+  "license": "GPL-3.0-or-later",
+  "engines": { "node": ">=22.5" },
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "build:fresh": "node tools/build.mjs --fetch",
+    "icons": "node tools/icons.mjs",
+    "test": "node --test tests/unit.test.mjs",
+    "test:browser": "node --test --test-force-exit tests/browser.test.mjs",
+    "test:language": "node --test --test-force-exit tests/language.test.mjs",
+    "test:update": "node --test --test-force-exit tests/update.test.mjs",
+    "store": "node tools/store.mjs",
+    "test:popup": "node --test --test-force-exit tests/popup.test.mjs",
+    "test:stealth": "node --test --test-force-exit tests/stealth.test.mjs",
+    "test:detectors": "node tests/detectors.mjs",
+    "test:sponsors": "node tests/sponsors.mjs",
+    "test:youtube": "node tests/youtube.mjs",
+    "test:sites": "node tests/sites.mjs",
+    "bench": "node tests/bench.mjs",
+    "release": "node tools/build.mjs --zip",
+    "source": "node tools/source.mjs"
+  }
+}

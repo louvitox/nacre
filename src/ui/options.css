@@ -1,0 +1,119 @@
+html { scrollbar-gutter: stable; }
+body { min-height: 100vh; }
+
+/* Barre latérale en verre : seule surface translucide de la page. */
+#nav {
+  position: fixed; inset: 14px auto 14px 14px; z-index: 2; width: 232px; padding: 18px 10px; border-radius: 24px;
+  background: var(--glass); backdrop-filter: blur(30px) saturate(1.5);
+  box-shadow: inset 0 0.5px 0 var(--glass-edge), 0 0 0 0.5px var(--line), 0 12px 34px -14px rgba(0, 0, 0, 0.18);
+}
+.brand { display: flex; align-items: center; gap: 10px; padding: 2px 10px 20px; font: 600 17px/1 -apple-system, 'SF Pro Display', 'Segoe UI Variable Display', 'Segoe UI', system-ui, sans-serif; letter-spacing: -0.01em; }
+.brand .pearl { --size: 24px; }
+.brand .pearl .lit { box-shadow: inset 0 -2px 4px rgba(70, 92, 98, 0.25), 0 2px 5px -1px rgba(40, 70, 74, 0.45); }
+#nav a {
+  display: flex; align-items: center; gap: 11px; height: 38px; padding: 0 11px; border-radius: 12px;
+  color: var(--ink); text-decoration: none; transition: background 0.15s;
+}
+#nav a .icon { width: 19px; height: 19px; color: var(--ink-2); }
+#nav a:hover { background: var(--hover); }
+#nav a[aria-current] { background: var(--well); font-weight: 600; }
+#nav a[aria-current] .icon { color: var(--accent); }
+
+#main { max-width: 768px; margin: 0 auto; padding: 44px 32px 96px; transform: translateX(123px); }
+#main > * { animation: in 0.35s var(--ease); }
+@keyframes in { from { opacity: 0; transform: translateY(8px); } }
+@media (max-width: 1240px) { #main { margin: 0 0 0 260px; transform: none; } }
+@media (max-width: 760px) {
+  #nav { position: sticky; inset: 8px auto auto; width: auto; margin: 8px; padding: 6px; display: flex; gap: 2px; overflow-x: auto; scrollbar-width: none; border-radius: 20px; }
+  .brand { display: none; }
+  #nav a { flex: none; }
+  #nav a:not([aria-current]) span { display: none; }
+  #main { margin: 0; padding: 20px 14px 64px; }
+}
+
+h1.title { margin: 0 4px 22px; font: 600 30px/1.15 -apple-system, 'SF Pro Display', 'Segoe UI Variable Display', 'Segoe UI', system-ui, sans-serif; letter-spacing: -0.022em; }
+.head { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; }
+h2.section { margin: 30px 16px 9px; font-weight: 600; font-size: 15px; }
+.note { margin: 9px 16px 0; color: var(--ink-2); font-size: 12.5px; line-height: 1.45; max-width: 64ch; }
+.group + .group { margin-top: 12px; }
+.row { min-height: 54px; }
+
+/* Vue d'ensemble */
+.board { padding: 24px 26px 20px; }
+.board .headline { display: flex; justify-content: space-between; align-items: flex-start; gap: 20px; }
+.board .seg { width: 250px; flex: none; }
+.figure { font: 600 54px/1 -apple-system, 'SF Pro Display', 'Segoe UI Variable Display', 'Segoe UI', system-ui, sans-serif; letter-spacing: -0.035em; }
+.figure + p { margin-top: 7px; color: var(--ink-2); }
+.chart { position: relative; display: flex; align-items: flex-end; gap: 6px; height: 168px; margin-top: 26px; border-bottom: 1px solid var(--line); }
+.chart .col { position: relative; flex: 1; height: 100%; display: flex; align-items: flex-end; justify-content: center; }
+.chart .col i { display: block; width: min(100%, 24px); border-radius: 4px 4px 0 0; background: var(--bar); transition: background 0.15s; }
+.chart .col:last-child i { background: var(--accent); }
+.chart .col:hover i, .chart .col:focus-visible i { background: var(--ink-2); }
+.axis { display: flex; gap: 6px; margin-top: 7px; color: var(--ink-3); font-size: 11.5px; }
+.axis span { flex: 1; text-align: center; white-space: nowrap; }
+.tip {
+  position: absolute; bottom: calc(100% + 6px); left: 50%; z-index: 3; min-width: 156px; padding: 10px 13px; border-radius: 13px;
+  background: var(--card); box-shadow: 0 0 0 0.5px var(--line), 0 10px 30px rgba(0, 0, 0, 0.18); font-size: 12.5px; pointer-events: none; transform: translateX(-50%);
+}
+.tip b { display: block; margin-bottom: 4px; font-weight: 600; }
+.tip div { display: flex; justify-content: space-between; gap: 18px; color: var(--ink-2); }
+.tip div span:last-child { color: var(--ink); font-variant-numeric: tabular-nums; }
+.col:nth-child(-n + 2) .tip { left: 0; transform: none; }
+.col:nth-last-child(-n + 2) .tip { left: auto; right: 0; transform: none; }
+details.data { margin-top: 14px; color: var(--ink-2); font-size: 12.5px; }
+details.data summary { cursor: pointer; width: max-content; border-radius: 4px; }
+details.data table { width: 100%; margin-top: 10px; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+details.data th, details.data td { padding: 5px 6px; text-align: right; border-top: 1px solid var(--line); font-weight: 400; }
+details.data :is(th, td):first-child { text-align: left; }
+.kinds { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--line); }
+.kinds > div { padding: 15px 20px; background: var(--card); }
+.kinds b { display: block; font: 600 23px/1.15 -apple-system, 'SF Pro Display', 'Segoe UI Variable Display', 'Segoe UI', system-ui, sans-serif; letter-spacing: -0.02em; }
+.kinds span { color: var(--ink-2); font-size: 13px; }
+.rank .row { min-height: 44px; padding-block: 8px; }
+.rank .meter { width: 34%; height: 6px; border-radius: 3px; background: var(--well); }
+.rank .meter i { display: block; height: 100%; min-width: 6px; border-radius: 3px; background: var(--ink-3); }
+.rank .value { min-width: 54px; text-align: right; }
+
+.empty { padding: 34px 24px; text-align: center; color: var(--ink-2); }
+.levels { padding: 16px; }
+.levels p { margin: 12px 4px 0; color: var(--ink-2); font-size: 13px; }
+
+.row .err { color: var(--alert); }
+.row a { color: inherit; text-decoration-color: var(--ink-3); text-underline-offset: 3px; }
+.row.dim .label, .row.dim .sub { opacity: 0.55; }
+
+.field { flex: 1; min-width: 0; height: 38px; padding: 0 13px; border: 0; border-radius: 12px; background: var(--well); }
+.field::placeholder { color: var(--ink-3); }
+form.row { gap: 10px; }
+form .msg { flex-basis: 100%; }
+textarea.code {
+  display: block; width: 100%; min-height: 190px; padding: 15px 17px; border: 0; resize: vertical; background: transparent;
+  font: 13px/1.6 ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, monospace; tab-size: 2;
+}
+textarea.code:focus-visible { outline-offset: -3px; border-radius: var(--r-card); }
+.foot { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 12px 10px 17px; border-top: 1px solid var(--line); color: var(--ink-2); font-size: 12.5px; }
+.ok .icon { color: var(--accent); }
+.bad .icon { color: var(--alert); }
+
+.site-row { flex-wrap: wrap; }
+.site-row .seg { width: 294px; }
+.about { display: flex; align-items: center; gap: 24px; padding: 26px; }
+.about .pearl { --size: 84px; flex: none; }
+.about h2 { font: 600 24px/1.2 -apple-system, 'SF Pro Display', 'Segoe UI Variable Display', 'Segoe UI', system-ui, sans-serif; letter-spacing: -0.015em; }
+.about p { margin-top: 4px; color: var(--ink-2); }
+
+dialog {
+  width: 380px; padding: 24px; border: 0; border-radius: 24px; color: var(--ink); background: var(--card);
+  box-shadow: 0 0 0 0.5px var(--line), 0 30px 80px rgba(0, 0, 0, 0.35);
+}
+dialog[open] { animation: pop-in 0.3s var(--spring); }
+@keyframes pop-in { from { opacity: 0; transform: scale(0.95); } }
+dialog::backdrop { background: rgba(0, 0, 0, 0.32); }
+dialog h2 { font-weight: 600; font-size: 17px; }
+dialog p { margin-top: 7px; color: var(--ink-2); font-size: 13.5px; }
+dialog div { display: flex; justify-content: flex-end; gap: 8px; margin-top: 22px; }
+
+@media (max-width: 760px) {
+  .board .headline { flex-direction: column; }
+  .site-row .seg { width: 100%; }
+}
